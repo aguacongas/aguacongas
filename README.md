@@ -1,9 +1,9 @@
 ### Hi there 👋
 I'm **Olivier Lefebvre**
 
-- 🔭 I’m currently working on [TheIdServer](https://github.com/Aguafrommars/TheIdServer)
-- 🤔 I’m looking for help with [TheIdServer](https://github.com/Aguafrommars/TheIdServer)
-- 💬 Ask me about [TheIdServer](https://github.com/Aguafrommars/TheIdServer), .Net, C#, TypeScript, Javascript, DevOps
+- 🔭 I’m currently working on [puridentityserver](https://github.com/aguacongas/puridentityserver)
+- 🤔 I’m looking for help with [puridentityserver](https://github.com/aguacongas/puridentityserver)
+- 💬 Ask me about [puridentityserver](https://github.com/aguacongas/puridentityserver), [TheIdServer](https://github.com/Aguafrommars/TheIdServer), .Net, C#, TypeScript, Javascript, DevOps
 - 📫 How to reach me: [aguacongas@gmail.com](mailto:aguacongas@gmail.com)
 
 ![ReadMe Card](https://github-readme-stats.vercel.app/api?username=aguacongas)  
